@@ -1,0 +1,25 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  background: black;
+  padding: 16px;
+}
+nav a {
+  color: white;
+  margin: 0 16px;
+  text-decoration: none;
+}
+header, section, footer {
+  padding: 32px;
+  text-align: center;
+}
+@media (min-width: 768px) {
+  header h1 {
+    font-size: 48px;
+  }
+}
